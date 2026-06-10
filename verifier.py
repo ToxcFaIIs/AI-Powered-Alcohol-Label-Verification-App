@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn==0.32.1
+python-multipart==0.0.19
+pydantic==2.10.3
+rapidfuzz==3.10.1
+easyocr==1.7.2
+opencv-python-headless==4.10.0.84
+Pillow==11.0.0
+numpy==2.1.3
